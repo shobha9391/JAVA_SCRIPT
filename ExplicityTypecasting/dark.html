@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="mode()" id="msg">light/dark</button>                                                                   
+    <script>
+        var res = true;
+        var msg = document.getElementById("msg");
+        var mode = ()=>
+    {
+            if(res==true)
+          {
+              document.body.style.background="#000";
+              res = false;
+              msg.textContent = "Light🤗";
+          }
+            else
+          {
+            
+            document.body.style.background="#fff";
+            res = true;
+            msg.textContent = "Dark😁";
+         }
+    }
+    </script>
+    
+</body>
+</html>
